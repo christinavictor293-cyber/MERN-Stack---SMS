@@ -33,7 +33,7 @@ app.get("/api/student", (req,res)=>{
 
 
 
-app.get("/api/test",(req,res,next)=>{
+app.get("/health",(req,res,next)=>{
     res.status(200).json({
         success : true,
         message : "Backend is running"
