@@ -3,13 +3,13 @@ import mongoose from "mongoose";
 // Connect to MongoDB test database
 export const connectTestDB = async () => {
 
-  const mongoURI = process.env.MONGO_URI;
+  const mongoURL = process.env.MONGO_URL;
 
-  if (!mongoURI) {
-    throw new Error("MONGO_URI is missing");
+  if (!mongoURL) {
+    throw new Error("MONGO_URL is missing");
   }
 
-  await mongoose.connect(mongoURI, {
+  await mongoose.connect(mongoURL, {
     serverSelectionTimeoutMS: 10000
   });
 
