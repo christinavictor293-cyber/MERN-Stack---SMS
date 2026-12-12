@@ -1,9 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/documents"
+  baseURL: import.meta.env.VITE_RAG_API_URL
 });
-
 // Upload PDF
 export const uploadPDF = (file) => {
 
